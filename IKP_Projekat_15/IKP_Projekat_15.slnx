@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../DataStructures/DataStructures.vcxproj" Id="a533a35f-5be1-488b-a79e-dfaf34af337c" />
+  <Project Path="../GroupCore/GroupCore.vcxproj" Id="0a4c4760-ef01-4e33-87ce-832401ca7a7e" />
+  <Project Path="../IKPClient/IKPClient.vcxproj" Id="018a7284-b168-471b-8e74-6cb910c6b4b5" />
+  <Project Path="../NetworkCommon/NetworkCommon.vcxproj" Id="3bb530a9-fe44-438e-b3b2-53c9d4540bc6" />
+  <Project Path="../ServerCore/ServerCore.vcxproj" Id="5ee0fda3-2b0e-46da-ba45-5ad6988cffa3" />
+  <Project Path="../StressTests/StressTests.vcxproj" Id="09aa2fb7-7cec-4d04-8c68-67e02e53db2f" />
+  <Project Path="../StressTests2/StressTests2.vcxproj" Id="0b066e21-5652-4faa-a37c-f13a5796d68c" />
+  <Project Path="../UnitTests/UnitTests.vcxproj" Id="5ecb6035-2152-4c56-86f1-f57d366ed717" />
+  <Project Path="IKP_Projekat_15.vcxproj" Id="8a982c15-c8ca-48a5-b65c-11cabe1ac007" />
+</Solution>
