@@ -1,0 +1,87 @@
+Warning: The -v switch is obsolete. Verbose is always on.
+// 
+// UMDH: Logtime 2026-11-29 13:58 - Machine=ANONIMIZOVAN-RACUNAR - PID=21200
+// 
+
+// Debug privilege has been enabled.
+// OS version 10.0 
+// 
+// Preparing to dump heap allocations.
+// Only allocations for which the heap manager collected a stack are dumped. Allocations whithout stack are ignored.
+// The stack trace for an allocation is dumped as a list of addresses. They will be resolved to function names at compare time.
+// 
+// Connecting to process 21200 ...
+// Process 21200 opened handle=252.
+// 
+// Loaded modules and symbol info: 
+//    Base Size ModuleName*ModuleTimeStamp*PdbName*PdbId*PdbAge
+//        7FF6741E0000    3C000 C:\Projects\IKP\IKP_Projekat_15\x64\Debug\IKP_Projekat_15.exe*6b087f2f*C:\Projects\IKP\IKP_Projekat_15\x64\Debug\IKP_Projekat_15.pdb*7b19509b5a734765a842be6be43a418e*9
+//        7FFCA18B0000   1F8000 C:\WINDOWS\SYSTEM32\ntdll.dll*7ec9c15d*ntdll.pdb*180bf1b90aa75697d0efea5e5630ac7e*1
+//        7FFCA0310000    C2000 C:\WINDOWS\System32\KERNEL32.DLL*eee0fc1a*kernel32.pdb*e02f64ed8da50ec6e7691c0ac0bc2578*1
+//        7FFC9F0D0000   2F6000 C:\WINDOWS\System32\KERNELBASE.dll*56511854*kernelbase.pdb*53b51385668728ba4297c9c78eec92dd*1
+//        7FFCA0C70000    6B000 C:\WINDOWS\System32\WS2_32.dll*7a0d31bc*ws2_32.pdb*c4af2923bb8706346f027c3a7631e89f*1
+//        7FFC9FA80000   120000 C:\WINDOWS\System32\RPCRT4.dll*a4457baa*rpcrt4.pdb*e7adf238ddafceaec2448239de608c70*1
+//        7FFC88A80000     F000 C:\WINDOWS\SYSTEM32\VCRUNTIME140_1D.dll*74a0f93e*F:\1\s\binaries\amd64ret\bin\amd64\\vcruntime140_1d.amd64.pdb*1fdc1ea45886fa51c41d8a28380e755e*1
+//        7FFC6FF80000    31000 C:\WINDOWS\SYSTEM32\VCRUNTIME140D.dll*a1c46b40*F:\1\s\binaries\amd64ret\bin\amd64\\vcruntime140d.amd64.pdb*a327f2bb141273cd31b0e97ae9d6b483*1
+//        7FFBBCA10000   204000 C:\WINDOWS\SYSTEM32\ucrtbased.dll*dbea451b*ucrtbased.pdb*07213d35ffc7ab15cf10a42303fa809f*2
+//        7FFC9CD90000    12000 C:\WINDOWS\SYSTEM32\kernel.appcore.dll*76a5b55a*Kernel.Appcore.pdb*ff8898495a82a37624b4a1fdf19e2a5d*1
+//        7FFCA03E0000    9E000 C:\WINDOWS\System32\msvcrt.dll*9bf60e04*msvcrt.pdb*cd5f2a5bd01c905ac199f6190927cdf9*1
+//        7FFC9E590000    6A000 C:\WINDOWS\system32\mswsock.dll*9c6a4a4b*mswsock.pdb*9b5d641932979b8f64e2086379cbdbd8*1
+// 
+// Loaded modules: 
+//    Base Size Module
+//        7FF6741E0000    3C000 C:\Projects\IKP\IKP_Projekat_15\x64\Debug\IKP_Projekat_15.exe
+//        7FFCA18B0000   1F8000 C:\WINDOWS\SYSTEM32\ntdll.dll
+//        7FFCA0310000    C2000 C:\WINDOWS\System32\KERNEL32.DLL
+//        7FFC9F0D0000   2F6000 C:\WINDOWS\System32\KERNELBASE.dll
+//        7FFCA0C70000    6B000 C:\WINDOWS\System32\WS2_32.dll
+//        7FFC9FA80000   120000 C:\WINDOWS\System32\RPCRT4.dll
+//        7FFC88A80000     F000 C:\WINDOWS\SYSTEM32\VCRUNTIME140_1D.dll
+//        7FFC6FF80000    31000 C:\WINDOWS\SYSTEM32\VCRUNTIME140D.dll
+//        7FFBBCA10000   204000 C:\WINDOWS\SYSTEM32\ucrtbased.dll
+//        7FFC9CD90000    12000 C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+//        7FFCA03E0000    9E000 C:\WINDOWS\System32\msvcrt.dll
+//        7FFC9E590000    6A000 C:\WINDOWS\system32\mswsock.dll
+// 
+// Process modules enumerated.
+// Debug library initialized ...
+7FFCA18B0000-7FFCA1AA7FFF DBGHELP: ntdll - public symbols  
+        C:\Symbols\ntdll.pdb\180BF1B90AA75697D0EFEA5E5630AC7E1\ntdll.pdb
+
+*- - - - - - - - - - Start of data for heap @ 1BAFD6C0000 - - - - - - - - - -
+
+REQUESTED bytes + OVERHEAD at ADDRESS by BackTraceID
+     STACK if not already dumped.
+
+*- - - - - - - - - - Heap 1BAFD6C0000 Hogs - - - - - - - - - -
+
+
+*- - - - - - - - - - End of data for heap @ 1BAFD6C0000 - - - - - - - - - -
+
+
+*- - - - - - - - - - Start of data for heap @ 1BAFD650000 - - - - - - - - - -
+
+REQUESTED bytes + OVERHEAD at ADDRESS by BackTraceID
+     STACK if not already dumped.
+
+*- - - - - - - - - - Heap 1BAFD650000 Hogs - - - - - - - - - -
+
+
+*- - - - - - - - - - End of data for heap @ 1BAFD650000 - - - - - - - - - -
+
+
+*- - - - - - - - - - Start of data for heap @ 1BAFDA20000 - - - - - - - - - -
+
+REQUESTED bytes + OVERHEAD at ADDRESS by BackTraceID
+     STACK if not already dumped.
+
+*- - - - - - - - - - Heap 1BAFDA20000 Hogs - - - - - - - - - -
+
+
+*- - - - - - - - - - End of data for heap @ 1BAFDA20000 - - - - - - - - - -
+
+Warning: 
+Warning: UMDH didn't find any allocations that have stacks collected.
+Warning: Traces could not be callected because the Stack Trace Database is full.
+Warning: Increase the size of the Stack Trace Database using GFLAGS.
+Warning: 
